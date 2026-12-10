@@ -39,15 +39,23 @@ Further confirmed speakers:
 
 <br>
 
+#### Title: The Kodaira dimension of the moduli space of principally polarized abelian 6-folds
+
+11 December 2026, Jeremy Feusi (ETH Zurich)
+
+Abstract: In this talk we will discuss how the study of the geometry of moduli spaces of abelian varieties naturally leads to several interesting questions on Siegel--Jacobi modular forms. I will then report on recent joint work with G. Farkas in which we determine
+the Kodaira dimension of the moduli space of principally polarized abelian 6-folds. As a corollary, we obtain non-trivial bounds on the weight and index of Siegel--Jacobi modular forms of genus 5.
+<br>
+
+## - Past Talks -
+
+<br>
+
 #### Title: The Geometry of Symmetry 
 
 13 November 2026, Jiahao Niu (Stanford)
 
 Abstract: This talk is a short tour of geometric representation theory. Representation theory studies symmetries through group actions on vector spaces. Its subjects range from finite and algebraic groups to Lie algebras and real or p-adic Lie groups. Through concrete examples such as G_m, G_a, and SL_2, we will go through some basic results and see how geometry connects these settings. Along the way, we will encounter geometric Satake and the Arkhipov–-Bezrukavnikov equivalence. We will conclude with a special case of recent joint work with Xinyu Li on the Arkhipov–-Bezrukavnikov equivalence with modular coefficients.
-
-<br>
-
-## - Past Talks -
 
 <br>
 
