@@ -16,7 +16,7 @@ More than anything, it is a chance for us to get together, chat a bit, and enjoy
 
 #### Logistics
 
-- Time: Fridays 9am EST, 2pm GMT, 3pm CET, and 9pm CST
+- Time: Fridays 9am EST, 2pm GMT, 3pm CET, and 9pm CST (default, but we are flexible)
 - Zoom ID: 949 924 7490
 - Recordings: available on request
 
