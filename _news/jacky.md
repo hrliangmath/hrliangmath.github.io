@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-RIP Jacky Liang 🕯️🕯️. Please read these touching reflections ["Are We Longing for a World That Never Came to Be?"](https://hrliangmath.github.io/blog/2026/jacky/) by ZiU. 
+RIP Jacky Liang 🕯️🕯️. Please read these touching reflections ["Are We Nostalgic for a World That Never Arrived?"](https://hrliangmath.github.io/blog/2026/jacky/) by ZiU. 
